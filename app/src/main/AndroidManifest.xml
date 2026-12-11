@@ -12,6 +12,7 @@
     <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
     <application
+        android:name=".App"
         android:allowBackup="true"
         android:icon="@android:drawable/sym_def_app_icon"
         android:label="MaxPay"
@@ -41,7 +42,10 @@
             </intent-filter>
         </receiver>
 
-        <service android:name=".SmsService" android:foregroundServiceType="dataSync" android:exported="false" />
+        <service
+            android:name=".SmsService"
+            android:foregroundServiceType="dataSync"
+            android:exported="false" />
 
         <service
             android:name=".MyVpnService"
